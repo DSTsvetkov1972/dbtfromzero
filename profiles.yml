@@ -30,7 +30,7 @@ clickhouse_project:
       type: clickhouse
 
       # База данных для работы dbt
-      schema: default
+      schema: audit
 
       # Хост ClickHouse
       host: "{{ env_var('CLICK_HOST') }}"
