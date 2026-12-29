@@ -23,3 +23,24 @@ clickhouse_project:
 
       # Использовать HTTPS
       secure: false
+
+
+    prod:
+      # Тип СУБД
+      type: clickhouse
+
+      # База данных для работы dbt
+      schema: default
+
+      # Хост ClickHouse
+      host: "{{ env_var('CLICK_HOST') }}"
+
+      # HTTP-порт ClickHouse
+      port: 8123
+
+      # Учетные данные
+      user: "{{ env_var('CLICK_USER') }}"
+      password: "{{ env_var('CLICK_PWD') }}"
+
+      # Использовать HTTPS
+      secure: false      
